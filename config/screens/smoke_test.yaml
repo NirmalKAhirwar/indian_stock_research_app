@@ -1,0 +1,6 @@
+name: Smoke Test
+description: Loose filter used to verify the pipeline end-to-end.
+sort_by: composite
+filters:
+  market_cap_cr: {min: 0}
+  return_6m: {min: -100}

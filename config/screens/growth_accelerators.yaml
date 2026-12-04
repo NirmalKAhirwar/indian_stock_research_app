@@ -1,0 +1,17 @@
+name: Growth Accelerators
+description: >-
+  Small/mid caps with accelerating revenue + profit growth, healthy returns on
+  capital, low leverage and price momentum. A candidate list, not a buy list.
+sort_by: composite
+filters:
+  market_cap_cr: {min: 500, max: 50000}
+  avg_turnover_cr: {min: 2}
+  revenue_cagr_3y: {min: 15}
+  eps_cagr_3y: {min: 15}
+  latest_q_sales_yoy: {min: 12}
+  latest_q_pat_yoy: {min: 15}
+  roce: {min: 15}
+  debt_to_equity: {max: 0.75}
+  peg: {max: 2.0}
+  return_6m: {min: -10}
+  dist_52w_high_pct: {max: 25}

@@ -1,0 +1,13 @@
+name: Quality Compounders
+description: >-
+  Profitable, cash-generative businesses with high returns on capital and low
+  debt. Slower, but historically more durable than pure momentum.
+sort_by: composite
+filters:
+  market_cap_cr: {min: 1000}
+  roe: {min: 15}
+  roce: {min: 15}
+  cfo_to_op: {min: 0.7}
+  debt_to_equity: {max: 0.5}
+  revenue_cagr_3y: {min: 10}
+  promoter_holding: {min: 30}

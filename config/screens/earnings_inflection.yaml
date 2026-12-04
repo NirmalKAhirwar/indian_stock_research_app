@@ -1,0 +1,21 @@
+name: Earnings Inflection
+description: >-
+  Strict version of the exponential shortlist. Requires growth to be accelerating
+  versus the three-year trend and profit to be growing faster than sales, which is
+  the operating-leverage signature. Expect very few names; that is the point.
+sort_by: composite
+filters:
+  market_cap_cr: {min: 300, max: 50000}
+  avg_turnover_cr: {min: 1}
+  revenue_cagr_3y: {min: 15}
+  eps_cagr_3y: {min: 15}
+  latest_q_sales_yoy: {min: 15}
+  latest_q_pat_yoy: {min: 15}
+  growth_acceleration: {min: 0}
+  pat_outpacing_sales: true
+  opm_trend: {min: 0}
+  roce: {min: 15}
+  debt_to_equity: {max: 1.0}
+  peg: {max: 3.0}
+  return_6m: {min: 0}
+  dist_52w_high_pct: {max: 25}

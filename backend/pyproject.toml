@@ -1,0 +1,40 @@
+[project]
+name = "stocklab"
+version = "0.1.0"
+description = "Personal Indian stock screener built on public Screener.in data"
+requires-python = ">=3.12"
+dependencies = [
+  "httpx>=0.27",
+  "beautifulsoup4>=4.12",
+  "lxml>=5.2",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "sqlalchemy>=2.0",
+  "typer>=0.12",
+  "rich>=13.7",
+  "pyyaml>=6.0",
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "fastapi>=0.111",
+  "uvicorn[standard]>=0.30",
+  "apscheduler>=3.10",
+  "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "respx>=0.21"]
+
+[project.scripts]
+stocklab = "stocklab.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["stocklab"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
